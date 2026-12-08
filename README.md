@@ -8,7 +8,7 @@
 
 </div>
 
-I work on multi-robot navigation and multi-agent path finding, with a focus on crowded spaces where robots keep blocking each other. Before Michigan I spent three years in industry. At Floatic I built the navigation stack and middleware for a fleet of warehouse robots. At Metafarmers I led a seven-person robotics team that put two agricultural robots into production.
+I work on multi-robot navigation and multi-agent path finding, with a focus on crowded spaces where robots keep blocking each other. Before Michigan I spent nearly four years in the robotics industry. At Floatic I built the navigation stack and middleware for a fleet of warehouse robots. At Metafarmers I led a seven-person robotics team that put two agricultural robots into production.
 
 **I am looking for PhD positions starting in Fall 2027.**
 
@@ -18,14 +18,21 @@ I work on multi-robot navigation and multi-agent path finding, with a focus on c
   <tr>
     <td valign="top">Sep&nbsp;2025&nbsp;–<br>Apr&nbsp;2026</td>
     <td>
-      <b>Robotics Software Team Lead</b> · <a href="https://metafarmers.ai">Metafarmers</a>, Seoul<br>
+      <b>Robot Product Team Lead</b> · <a href="https://metafarmers.ai">Metafarmers</a>, Seoul<br>
       Built and led a seven-person robotics team. Owned the Omni Farmer robotics stack from architecture to production, and designed the multi-robot management system so the deployment could grow to larger fleets.
     </td>
   </tr>
   <tr>
-    <td valign="top">Jul&nbsp;2022&nbsp;–<br>Sep&nbsp;2024</td>
+    <td valign="top">Jun&nbsp;2024&nbsp;–<br>Sep&nbsp;2025</td>
     <td>
-      <b>Robotics Software and Platform Engineer</b> · Floatic, Seoul<br>
+      <b>Software Leader</b> · Gogifarm<br>
+      Led development of an online marketplace for Korean beef and livestock products: the Kotlin and Spring Boot backend, the Next.js storefront and admin console, and the mobile apps.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">Jul&nbsp;2021&nbsp;–<br>Sep&nbsp;2024</td>
+    <td>
+      <b>Robotics Software Engineer</b> · Floatic, Seoul<br>
       Designed the Flody robot software architecture, with a middleware layer that kept robot code independent of the backend. Built multi-robot navigation for three warehouse sites and ran a fleet of 10 robots for more than 300 hours.
     </td>
   </tr>
@@ -113,7 +120,7 @@ I work on multi-robot navigation and multi-agent path finding, with a focus on c
     <td align="center" valign="top"><a href="https://ladianchad.github.io/ladianchad/projects/flody.html"><img src="docs/assets/flody.jpg" width="100%" alt="A Floatic picking robot in a warehouse aisle"></a></td>
     <td valign="top">
       <b><a href="https://ladianchad.github.io/ladianchad/projects/flody.html">Flody: warehouse robot fleet</a></b><br>
-      <sub>Floatic, 2022–2024</sub><br>
+      <sub>Floatic, 2021–2024</sub><br>
       Robots shared their poses and planned paths over a site-local Redis bus and added nearby robots to their own costmaps. Fleet deadlocks went from 3–4 per hour to about one every two hours, across 10 robots and 3 warehouse sites.<br>
       <a href="https://www.youtube.com/watch?v=0acR1xwGQf8">Demo video</a> · <a href="https://www.therobotreport.com/floatic-raises-38m-for-amrs-to-tackle-e-commerce-picking/">The Robot Report</a>
     </td>
